@@ -3,52 +3,45 @@
 
 ## 📊 About Me
 
-I am an IT graduate (2025) 
+I am a 2025 B.Tech Information Technology graduate looking for entry-level Data Analyst opportunities.
 
-I use SQL, Excel, Power BI, and Python to clean data, perform analysis, build dashboards, and generate insights that support data-driven decision-making.
-
-Currently building practical data analytics projects to strengthen my skills in data cleaning, exploratory data analysis, SQL analysis, and business intelligence.
+I use **MySQL, Python, Power BI, and Excel** to clean messy data, explore patterns, and build simple dashboards that help businesses make better decisions.
 
 ---
 
 ## 🛠️ Skills
 
-### SQL
-
-* Joins
-* CTEs
-* Aggregations
-* Window Functions
-* CASE Statements
-* Subqueries
-
-### Excel
-
-* Pivot Tables
-* Data Cleaning
-* Conditional Formatting
-* XLOOKUP / VLOOKUP
-* Dashboards
+- **Programming & Database:** Python, MySQL
+- **Data Analysis:** Data Cleaning, Exploratory Data Analysis (EDA)
+- **BI & Reporting:** Power BI, Power Query, DAX, Excel, Interactive Dashboards, KPI Analysis
+- **Version Control:** Git, GitHub
 
 ---
 
 ## 📊 Featured Projects
 
-### 🏥 Healthcare Cost & Patient Treatment Analysis
+### 🏦 [Banking Customer Churn Analysis](https://github.com/sharmi2011/banking-customer-churn-analysis)
+**MySQL | Python | Power BI**
 
-**Python | SQL | Excel **
-
-Analyzed healthcare data to understand patient distribution, billing patterns, admission types, insurance-provider billing, and treatment duration.
+Analyzed 10,000 bank customer records to understand why customers leave the bank. Found a 20.38% churn rate and built an interactive Power BI dashboard to track churn by country, age, activity status, and number of products.
 
 **Status:** Completed
 
 ---
 
-### 📈 Sales Analysis Dashboard
+### 🛒 [E-Commerce Return & Profitability Analysis](https://github.com/sharmi2011/e-commerce-return-profitability-analysis)
+**MySQL | Python | Power BI**
 
-**Power BI | Excel**
+Analyzed 5,000 online shopping orders to find why products get returned and how returns affect store profit. Found a 29% overall return rate (with Clothing highest at 37.43%) and built a Power BI dashboard to track return trends and profit.
 
-Built an interactive dashboard to analyze sales performance and identify important business trends.
+**Status:** Completed
+
+---
+
+### 🏥 [https://github.com/sharmi2011/healthcare-cost-patient-treatment-analysis]
+**MySQL | Python | Excel | Power BI**
+
+Analyzed 54,860 cleaned hospital patient records to understand medical billing, patient counts, insurance billing, and length of stay. Built an interactive Power BI dashboard to track total billing, average stay (15.50 days), and patient distribution across conditions and admission types.
 
 **Status:** Completed
 
@@ -56,14 +49,13 @@ Built an interactive dashboard to analyze sales performance and identify importa
 
 ## 📜 Certifications
 
-* Google — Foundations: Data, Data, Everywhere
-* Deloitte Australia — Data Analytics Virtual Experience
+- Google — Foundations: Data, Data, Everywhere
+- Deloitte Australia — Data Analytics Virtual Experience (Forage)
 
 ---
 
 ## 📫 Connect With Me
 
-* GitHub: https://github.com/sharmi2011
-* LinkedIn: www.linkedin.com/in/sharmila-j-2011sharmi
-* Email: [sharmilajagan2003@gmail.com](mailto:sharmilajagan2003@gmail.com)
-
+- **GitHub:** [github.com/sharmi2011](https://github.com/sharmi2011)
+- **LinkedIn:** [linkedin.com/in/sharmila-j-2011sharmi](https://www.linkedin.com/in/sharmila-j-2011sharmi)
+- **Email:** [sharmilajagan20@gmail.com](mailto:sharmilajagan20@gmail.com)
